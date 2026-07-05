@@ -1,0 +1,2 @@
+# Preserve index.html exactly as published (no line-ending conversion).
+index.html -text
